@@ -1,295 +1,273 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Private Georgia tours by bus and crossover, bus rental, car with driver, transfers from Tbilisi to Kazbegi, Kakheti, Mtskheta and custom routes.">
-    <meta name="keywords" content="Georgia tours, Tbilisi tours, Kazbegi tour, Kakheti wine tour, Mtskheta tour, Georgian Military Road, bus rental Georgia, car with driver Georgia, Tbilisi transfer, private tours Georgia">
-    <meta name="author" content="Go Georgia">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Go Georgia | Bus and Car Tours, Transfers from Tbilisi</title>
+    <meta name="description" content="Day trips and multi-day tours across Georgia by bus or crossover: Kazbegi, Kakheti, Mtskheta. Bus rental, car with driver and transfers from Tbilisi.">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="theme-color" content="#246b5d">
-    <link rel="canonical" href="https://gogeorgia.vip/">
+    <meta name="theme-color" content="#eef1ec" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0e1412" media="(prefers-color-scheme: dark)">
+    <link rel="canonical" href="https://promo.gogeorgia.vip/">
+    <link rel="alternate" hreflang="en" href="https://promo.gogeorgia.vip/?lang=en">
+    <link rel="alternate" hreflang="ru" href="https://promo.gogeorgia.vip/?lang=ru">
+    <link rel="alternate" hreflang="ka" href="https://promo.gogeorgia.vip/?lang=ka">
+    <link rel="alternate" hreflang="x-default" href="https://promo.gogeorgia.vip/">
+
     <meta property="og:type" content="website">
-    <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="Go Georgia">
-    <meta property="og:title" content="Go Georgia | Georgia Tours, Bus Rental and Transfers">
-    <meta property="og:description" content="Private Georgia tours by bus and crossover, bus rental, car with driver and transfers from Tbilisi.">
-    <meta property="og:url" content="https://gogeorgia.vip/">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&h=630&q=85">
-    <meta property="og:image:secure_url" content="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&h=630&q=85">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Go Georgia | Bus and Car Tours, Transfers from Tbilisi">
+    <meta property="og:description" content="Day trips and multi-day tours across Georgia by bus or crossover: Kazbegi, Kakheti, Mtskheta.">
+    <meta property="og:url" content="https://promo.gogeorgia.vip/">
+    <meta property="og:image" content="https://promo.gogeorgia.vip/media/photos/og-cover.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Mountain road in Georgia">
+    <meta property="og:image:alt" content="The Georgian Military Road near Sioni">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Go Georgia | Georgia Tours, Bus Rental and Transfers">
-    <meta name="twitter:description" content="Private Georgia tours by bus and crossover, bus rental, car with driver and transfers.">
-    <meta name="twitter:image" content="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&h=630&q=85">
-    <meta name="geo.region" content="GE-TB">
-    <meta name="geo.placename" content="Tbilisi, Georgia">
-    <link rel="alternate" hreflang="en" href="https://gogeorgia.vip/?lang=en">
-    <link rel="alternate" hreflang="ka" href="https://gogeorgia.vip/?lang=ka">
-    <link rel="alternate" hreflang="ru" href="https://gogeorgia.vip/?lang=ru">
-    <link rel="alternate" hreflang="az" href="https://gogeorgia.vip/?lang=az">
-    <link rel="alternate" hreflang="uk" href="https://gogeorgia.vip/?lang=uk">
-    <link rel="alternate" hreflang="be" href="https://gogeorgia.vip/?lang=be">
-    <link rel="alternate" hreflang="hy" href="https://gogeorgia.vip/?lang=hy">
-    <link rel="alternate" hreflang="x-default" href="https://gogeorgia.vip/?lang=en">
-    <title>Go Georgia | Georgia Tours, Bus Rental and Transfers</title>
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://images.unsplash.com">
-    <link rel="preconnect" href="https://commons.wikimedia.org">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css?v=10">
+    <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,600;7..72,700&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Georgian:wght@500;700&family=Noto+Sans+Georgian:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="media/photos/hero-military-road-1100.webp" imagesrcset="media/photos/hero-military-road-1100.webp 1100w, media/photos/hero-military-road-1920.webp 1920w" imagesizes="100vw">
+    <link rel="stylesheet" href="styles.css?v=21">
+
+    <!-- Set theme before paint to avoid a flash -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          document.documentElement.dataset.theme = t;
+        } catch (e) {}
+      })();
+    </script>
+
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "TravelAgency",
         "name": "Go Georgia",
-        "url": "https://gogeorgia.vip/",
-        "image": "https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1200&h=630&q=85",
-        "description": "Private Georgia tours by bus and crossover, bus rental, car with driver, transfers from Tbilisi to Kazbegi, Kakheti, Mtskheta and custom routes.",
-        "areaServed": {
-          "@type": "Country",
-          "name": "Georgia"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Tbilisi",
-          "addressCountry": "GE"
-        },
+        "url": "https://promo.gogeorgia.vip/",
+        "image": "https://promo.gogeorgia.vip/media/photos/og-cover.jpg",
+        "description": "Day trips and multi-day tours across Georgia by bus or crossover, bus rental, car with driver and transfers from Tbilisi.",
+        "telephone": "+995571271917",
+        "email": "tengizbabalashvili@gmail.com",
+        "areaServed": { "@type": "Country", "name": "Georgia" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Tbilisi", "addressCountry": "GE" },
+        "sameAs": ["https://gogeorgia.vip/"],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
-          "name": "Tours and transport rental",
+          "name": "Tours and transport",
           "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Bus tours in Georgia"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Crossover tours in Georgia"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Bus rental in Georgia"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Car with driver in Georgia"
-              }
-            }
+            { "@type": "Offer", "itemOffered": { "@type": "TouristTrip", "name": "Kazbegi day trip from Tbilisi" } },
+            { "@type": "Offer", "itemOffered": { "@type": "TouristTrip", "name": "Kakheti wine region day trip" } },
+            { "@type": "Offer", "itemOffered": { "@type": "TouristTrip", "name": "Mtskheta trip from Tbilisi" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bus rental with driver" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Car with driver" } }
           ]
         }
       }
     </script>
   </head>
   <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Reusable SVG symbols -->
+    <svg width="0" height="0" class="sr-defs" aria-hidden="true" focusable="false">
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8.3c.2-.4.5-.4.8-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c-.1.2-.1.4 0 .6.6 1.1 1.5 1.9 2.6 2.5.2.1.4.1.6-.1l.6-.6c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.6-.4.8-.6.4-1.4.6-2.2.4-2.9-.8-5.1-3-5.9-5.9-.2-.8 0-1.6.4-2.2Z" fill="currentColor"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h2.6l1.4 4-2 1.3a11 11 0 0 0 6.6 6.6l1.3-2 4 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2.5m0 14v2.5M2.5 12H5m14 0h2.5M5.3 5.3 7 7m10 10 1.7 1.7m0-13.4L17 7M7 17l-1.7 1.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M9 7.5v9l7.5-4.5Z" fill="currentColor"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    </svg>
+
     <header class="site-header" id="top">
-      <a class="brand" href="#top" aria-label="Go Georgia">
-        <svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true">
-          <defs>
-            <linearGradient id="logoGradient" x1="8" x2="56" y1="8" y2="56">
-              <stop stop-color="#246b5d"></stop>
-              <stop offset="0.55" stop-color="#e7b44f"></stop>
-              <stop offset="1" stop-color="#c84d3a"></stop>
-            </linearGradient>
-          </defs>
-          <rect width="64" height="64" rx="12" fill="url(#logoGradient)"></rect>
-          <path d="M10 39 23 23l8 10 8-15 15 21" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"></path>
-          <path d="M17 39h27c5 0 8 3 8 8v2H14v-7c0-2 1-3 3-3Z" fill="#fff"></path>
-          <path d="M21 42h7m5 0h7" fill="none" stroke="#246b5d" stroke-linecap="round" stroke-width="3"></path>
-          <circle cx="23" cy="50" r="3" fill="#171717"></circle>
-          <circle cx="43" cy="50" r="3" fill="#171717"></circle>
-        </svg>
-        <span id="brandName">Go Georgia</span>
-      </a>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#routes">
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M4 18 9 6l6 12 5-8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Go Georgia">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M6.5 26 14 15.5l4.5 5.5L24 11l9.5 15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+            <path d="M10 32c5-4.5 13-3 20-7" fill="none" stroke="var(--ochre)" stroke-width="2" stroke-linecap="round" stroke-dasharray="2.5 2.5"/>
           </svg>
-          <span>Маршруты</span>
+          <span>Go Georgia</span>
         </a>
-        <a href="#services">
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M5 13h14l-2-5H7z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path>
-            <path d="M6 13v4h12v-4M8 17v2m8-2v2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
-            <circle cx="8" cy="17" r="1.5" fill="currentColor"></circle>
-            <circle cx="16" cy="17" r="1.5" fill="currentColor"></circle>
-          </svg>
-          <span>Услуги</span>
-        </a>
-        <a href="#gallery">
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <rect x="4" y="5" width="16" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect>
-            <path d="m7 16 4-5 3 4 2-2 3 3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
-          </svg>
-          <span>Фото</span>
-        </a>
-        <a href="#videos">
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <rect x="4" y="6" width="16" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"></rect>
-            <path d="m11 10 5 2-5 2z" fill="currentColor"></path>
-          </svg>
-          <span>Видео</span>
-        </a>
-        <a href="#contacts">
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M6 5h12v14H6z" fill="none" stroke="currentColor" stroke-width="2"></path>
-            <path d="M8 8h8M8 12h8M8 16h5" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
-          </svg>
-          <span>Контакты</span>
-        </a>
-      </nav>
-      <div class="header-actions">
-        <div class="locale-picker" id="localePicker" role="combobox" aria-label="Choose language" aria-expanded="false" tabindex="0">
-          <span class="locale-flag" id="localeFlag" aria-hidden="true"></span>
-          <span class="locale-label" id="localeLabel">EN</span>
-          <svg class="locale-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <div class="locale-dropdown" id="localeDropdown" role="listbox"></div>
+
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="#routes" data-i18n="ui.nav.routes">Routes</a>
+          <a href="#services" data-i18n="ui.nav.services">Services</a>
+          <a href="#how" data-i18n="ui.nav.how">How it works</a>
+          <a href="#gallery" data-i18n="ui.nav.gallery">Photos</a>
+          <a href="#contacts" data-i18n="ui.nav.contacts">Contacts</a>
+        </nav>
+
+        <div class="header-tools">
+          <div class="lang" id="lang" role="group" aria-label="Language"></div>
+          <button class="icon-btn" id="themeToggle" type="button" data-i18n-aria="ui.theme" aria-label="Switch theme">
+            <svg class="only-light"><use href="#i-moon"/></svg>
+            <svg class="only-dark"><use href="#i-sun"/></svg>
+          </button>
+          <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-expanded="false" aria-controls="nav" data-i18n-aria="ui.menu" aria-label="Menu">
+            <span></span><span></span>
+          </button>
         </div>
-        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
-          <svg class="theme-icon sun-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle>
-            <path d="M12 2v3m0 14v3M2 12h3m14 0h3M4.9 4.9 7 7m10 10 2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
-          </svg>
-          <svg class="theme-icon moon-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M20 15.4A8 8 0 0 1 8.6 4 8 8 0 1 0 20 15.4Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path>
-          </svg>
-        </button>
       </div>
     </header>
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <main>
+    <main id="main">
+      <!-- HERO -->
       <section class="hero" aria-labelledby="heroTitle">
-        <img id="heroImage" class="hero-image" src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1800&q=80" alt="Mountain road in Georgia">
-        <div class="hero-overlay">
-          <p class="eyebrow" id="heroEyebrow">Авторские поездки</p>
-          <h1 id="heroTitle">Автобусные туры по Грузии без лишней суеты</h1>
-          <p class="hero-text" id="heroText">Горы, города, винные регионы и красивые остановки по дороге.</p>
+        <picture class="hero-photo">
+          <img src="media/photos/hero-military-road-1100.webp"
+               srcset="media/photos/hero-military-road-1100.webp 1100w, media/photos/hero-military-road-1920.webp 1920w"
+               sizes="100vw" alt="The Georgian Military Road in the Khevi valley near Sioni" fetchpriority="high">
+        </picture>
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow light" data-i18n="ui.hero.eyebrow">Tours and transport from Tbilisi</p>
+          <h1 id="heroTitle" data-i18n="ui.hero.title">Georgia at an easy pace, with a driver who knows the road</h1>
+          <p class="hero-text" data-i18n="ui.hero.text">Mountains, wine valleys and old monasteries. Day trips and longer routes for families, friends and groups.</p>
           <div class="hero-actions">
-            <a class="button primary" id="primaryContact" href="#contacts">Написать в WhatsApp</a>
-            <a class="button secondary" href="#gallery">Смотреть фото</a>
+            <a class="btn btn-primary js-whatsapp" href="https://wa.me/995571271917" target="_blank" rel="noopener">
+              <svg><use href="#i-whatsapp"/></svg><span data-i18n="ui.hero.whatsapp">Write on WhatsApp</span>
+            </a>
+            <a class="btn btn-glass" href="#routes"><span data-i18n="ui.hero.routes">See routes</span><svg><use href="#i-arrow"/></svg></a>
           </div>
         </div>
-        <div class="hero-road-wrap" aria-hidden="true">
-          <svg class="hero-road" viewBox="0 0 820 220">
-            <path class="road-line" d="M8 188 C170 86 278 206 430 98 S690 46 812 142"></path>
-            <g class="bus-icon">
-              <rect x="-28" y="-17" width="56" height="30" rx="6"></rect>
-              <path d="M-18 -17h24l10 10v8h-34z"></path>
-              <circle cx="-15" cy="16" r="5"></circle>
-              <circle cx="18" cy="16" r="5"></circle>
-            </g>
+
+        <!-- Layered Caucasus ridges + travelling route line -->
+        <svg class="hero-ridges" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+          <path class="ridge r1" data-depth="0.10" d="M0 140 C 70 118, 120 96, 190 88 S 300 46, 380 58 S 470 104, 560 92 S 690 40, 790 36 S 920 84, 1010 80 S 1130 44, 1220 60 S 1360 108, 1440 96 V260 H0Z"/>
+          <path class="ridge r2" data-depth="0.18" d="M0 184 C 90 168, 170 142, 260 146 S 400 176, 500 164 S 640 128, 740 136 S 880 176, 980 170 S 1120 138, 1220 146 S 1360 172, 1440 166 V260 H0Z"/>
+          <path id="heroRoute" class="route-path" d="M-20 236 C 180 196, 300 246, 480 214 S 800 170, 960 208 S 1260 232, 1460 192"/>
+          <circle class="route-dot" r="5">
+            <animateMotion dur="14s" repeatCount="indefinite" rotate="auto"><mpath href="#heroRoute"/></animateMotion>
+          </circle>
+          <path class="ridge r3" d="M0 238 C 240 222, 480 252, 720 236 S 1200 222, 1440 240 V260 H0Z"/>
+        </svg>
+      </section>
+
+      <div class="facts wrap" id="facts"></div>
+
+      <!-- ROUTES -->
+      <section class="section wrap" id="routes" aria-labelledby="routesTitle">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="ui.routes.eyebrow">Routes</p>
+          <h2 id="routesTitle" data-i18n="ui.routes.title">Where we go most often</h2>
+          <p class="section-lead" data-i18n="ui.routes.text">Every route can be changed: add a stop, stay longer, or combine two regions in one trip.</p>
+        </div>
+        <div class="routes" id="routesList"></div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section band" id="services" aria-labelledby="servicesTitle">
+        <svg class="topo" aria-hidden="true" data-topo="services"></svg>
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow" data-i18n="ui.services.eyebrow">Services</p>
+            <h2 id="servicesTitle" data-i18n="ui.services.title">Trips and transport for any group</h2>
+          </div>
+          <div class="services" id="servicesList"></div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="section wrap" id="how" aria-labelledby="howTitle">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="ui.how.eyebrow">How it works</p>
+          <h2 id="howTitle" data-i18n="ui.how.title">Three messages to a booked trip</h2>
+        </div>
+        <div class="steps">
+          <svg class="steps-line" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M40 30 C 200 -10, 300 70, 500 30 S 800 -10, 960 30"/>
           </svg>
+          <ol class="steps-list" id="stepsList"></ol>
         </div>
       </section>
 
-      <section class="section intro" aria-labelledby="introTitle">
-        <svg class="section-mark" viewBox="0 0 180 180" aria-hidden="true">
-          <path d="M22 130 C52 56 90 40 158 28"></path>
-          <path d="M38 134 C72 116 96 118 138 146"></path>
-          <circle cx="132" cy="46" r="12"></circle>
-        </svg>
-        <div>
-          <p class="eyebrow">О поездках</p>
-          <h2 id="introTitle">Комфортный автобус, понятный маршрут, живые места</h2>
-        </div>
-        <p id="introText">Однодневные и многодневные поездки для небольших групп. Можно уточнить даты, маршрут и свободные места напрямую.</p>
-      </section>
-
-      <section class="section" id="routes" aria-labelledby="routesTitle">
-        <svg class="section-mark right" viewBox="0 0 180 180" aria-hidden="true">
-          <path d="M22 118 C68 42 104 38 158 84"></path>
-          <path d="M28 140 C74 106 116 108 154 138"></path>
-          <circle cx="54" cy="62" r="10"></circle>
-        </svg>
+      <!-- GALLERY -->
+      <section class="section wrap" id="gallery" aria-labelledby="galleryTitle">
         <div class="section-head">
-          <p class="eyebrow">Маршруты</p>
-          <h2 id="routesTitle">Популярные направления</h2>
+          <p class="eyebrow" data-i18n="ui.gallery.eyebrow">Photos</p>
+          <h2 id="galleryTitle" data-i18n="ui.gallery.title">Along the way</h2>
         </div>
-        <div class="route-grid" id="routesList"></div>
+        <div class="gallery" id="galleryList"></div>
       </section>
 
-      <section class="section services" id="services" aria-labelledby="servicesTitle">
-        <div class="section-head">
-          <p class="eyebrow">Услуги</p>
-          <h2 id="servicesTitle">Поездки и аренда транспорта</h2>
-        </div>
-        <div class="service-grid" id="servicesList"></div>
+      <!-- VIDEO -->
+      <section class="section wrap video-section" aria-labelledby="videoTitle">
+        <a class="video-card" id="videoCard" href="https://www.youtube.com/watch?v=sC9pU38v8Y0" target="_blank" rel="noopener">
+          <span class="video-thumb">
+            <img src="https://img.youtube.com/vi/sC9pU38v8Y0/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+            <span class="play" aria-hidden="true"><svg><use href="#i-play"/></svg></span>
+          </span>
+          <span class="video-text">
+            <span class="eyebrow" data-i18n="ui.video.eyebrow">Video</span>
+            <span class="h3" id="videoTitle" data-i18n="ui.video.title">The Georgian Military Road</span>
+            <span class="muted" data-i18n="ui.video.text">A travel video by other travellers about the road to Kazbegi. It opens on YouTube.</span>
+            <span class="link"><span data-i18n="ui.video.watch">Watch on YouTube</span><svg><use href="#i-arrow"/></svg></span>
+          </span>
+        </a>
       </section>
 
-      <section class="section band" id="gallery" aria-labelledby="galleryTitle">
-        <div class="section-head">
-          <p class="eyebrow">Фото</p>
-          <h2 id="galleryTitle">Моменты из поездок</h2>
-        </div>
-        <div class="gallery-grid" id="galleryList"></div>
-      </section>
-
-      <section class="section" id="videos" aria-labelledby="videosTitle">
-        <div class="section-head">
-          <p class="eyebrow">Видео</p>
-          <h2 id="videosTitle">Видео с маршрутов</h2>
-        </div>
-        <div class="video-grid" id="videoList"></div>
-      </section>
-
+      <!-- CONTACTS -->
       <section class="section contacts" id="contacts" aria-labelledby="contactsTitle">
-        <div>
-          <p class="eyebrow">Контакты</p>
-          <h2 id="contactsTitle">Уточнить даты и места</h2>
-          <p id="contactsText">Напишите или позвоните, чтобы подобрать поездку и узнать детали.</p>
+        <svg class="topo" aria-hidden="true" data-topo="contacts"></svg>
+        <div class="wrap contacts-inner">
+          <div>
+            <p class="eyebrow light" data-i18n="ui.contacts.eyebrow">Contacts</p>
+            <h2 id="contactsTitle" data-i18n="ui.contacts.title">Tell us the date, we'll suggest the route</h2>
+            <p class="contacts-text" data-i18n="ui.contacts.text">Write or call: we'll check the dates and free seats and get back to you with the details.</p>
+            <a class="btn btn-primary btn-lg js-whatsapp" href="https://wa.me/995571271917" target="_blank" rel="noopener">
+              <svg><use href="#i-whatsapp"/></svg><span data-i18n="ui.hero.whatsapp">Write on WhatsApp</span>
+            </a>
+          </div>
+          <ul class="contact-list" id="contactList"></ul>
         </div>
-        <div class="contact-actions" id="contactActions"></div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="footer-brand">
-        <svg class="footer-logo" viewBox="0 0 64 64" aria-hidden="true">
-          <rect width="64" height="64" rx="12" fill="#246b5d"></rect>
-          <path d="M10 39 23 23l8 10 8-15 15 21" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"></path>
-          <path d="M17 39h27c5 0 8 3 8 8v2H14v-7c0-2 1-3 3-3Z" fill="#fff"></path>
-          <circle cx="23" cy="50" r="3" fill="#171717"></circle>
-          <circle cx="43" cy="50" r="3" fill="#171717"></circle>
-        </svg>
-        <div>
-          <strong id="footerText">Go Georgia</strong>
-          <p id="footerLead">Tours, transfers and transport rental across Georgia.</p>
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Go Georgia">
+            <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+              <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M6.5 26 14 15.5l4.5 5.5L24 11l9.5 15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+              <path d="M10 32c5-4.5 13-3 20-7" fill="none" stroke="var(--ochre)" stroke-width="2" stroke-linecap="round" stroke-dasharray="2.5 2.5"/>
+            </svg>
+            <span>Go Georgia</span>
+          </a>
+          <p data-i18n="ui.footer.lead">Tours, transfers and transport rental across Georgia.</p>
+          <a class="footer-platform" href="https://gogeorgia.vip/"><span data-i18n="ui.footer.platform">More about Georgia on gogeorgia.vip</span><svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="credits">
+          <p class="credits-title" data-i18n="ui.footer.credits">Photos</p>
+          <ul id="creditsList"></ul>
         </div>
       </div>
-      <div class="footer-meta">
-        <span id="copyrightText"></span>
-        <a class="back-top" href="#top" aria-label="Back to top">
-          <span id="backTopText">Top</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M12 19V5m0 0-6 6m6-6 6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
-          </svg>
-        </a>
+      <div class="wrap footer-bottom">
+        <span id="copyright">© Go Georgia</span>
+        <a class="to-top" href="#top"><span data-i18n="ui.footer.top">Back to top</span><svg><use href="#i-up"/></svg></a>
       </div>
     </footer>
 
-    <script src="data/site.js?v=5"></script>
-    <script src="scripts.js?v=9"></script>
+    <dialog class="lightbox" id="lightbox" aria-label="Photo">
+      <button class="icon-btn lightbox-close" type="button" id="lightboxClose" aria-label="Close"><svg><use href="#i-close"/></svg></button>
+      <img id="lightboxImg" alt="">
+      <p id="lightboxCaption"></p>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="data/site.js?v=21"></script>
+    <script src="scripts.js?v=21"></script>
   </body>
 </html>

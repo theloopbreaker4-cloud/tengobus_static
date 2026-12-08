@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gogeorgia.vip/sitemap.xml
+Sitemap: https://promo.gogeorgia.vip/sitemap.xml
